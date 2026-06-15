@@ -1,0 +1,61 @@
+import time
+
+def generate_action_plan():
+    print("=========================================================")
+    print("      NEURO-ENVIRONMENTAL DIAGNOSTIC ENGINE (v1.0)       ")
+    print("          Clinical Architect: Melissa, M.S.              ")
+    print("=========================================================\n")
+    time.sleep(1)
+    
+    print("INITIALIZING HIGH SCHOOL AUDIT INTAKE...\n")
+    
+    # 1. THE INTAKE (School Admin Data Entry)
+    school_name = input("Enter High School Name: ")
+    
+    print("\n--- STRESS & CORTISOL METRICS ---")
+    zero_period_tardy = input("Is 'Zero Period' or early morning tardiness HIGH? (y/n): ").lower()
+    hallway_noise = input("Are transition periods (hallways/lunch) high-decibel/chaotic? (y/n): ").lower()
+    
+    # FIX APPLIED HERE: Strip the % symbol before converting to float
+    ap_input = input("What is the AP/Honors mid-semester dropout rate? (Enter % as a number): ")
+    ap_dropout = float(ap_input.replace('%', '').strip())
+    
+    print("\n[+] PROCESSING CLINICAL LOGIC MATRIX...")
+    print("[+] ANALYZING CIRCADIAN AND SENSORY LOAD...")
+    time.sleep(2) # Simulating heavy data processing
+    
+    print("\n=========================================================")
+    print(f"        PROPRIETARY ACTION PLAN: {school_name.upper()} ")
+    print("=========================================================\n")
+    
+    # 2. MELISSA'S CLINICAL LOGIC (The Brain of the Operation)
+    
+    # Circadian Rhythm / Cortisol Spike Logic
+    if zero_period_tardy == 'y':
+        print(">> DIAGNOSIS: Severe Circadian Disruption & Morning Cortisol Spiking.")
+        print("   PROTOCOL: Mandate 'Soft-Start' mornings. No high-stakes testing before 9:30 AM.")
+        print("   JUSTIFICATION: Adolescent circadian rhythms clash with 7:00 AM academic demands, driving baseline anxiety.\n")
+    else:
+        print(">> DIAGNOSIS: Morning cortisol levels within acceptable operational parameters.\n")
+
+    # Sensory Overload / OCD & ADHD Trigger Logic
+    if hallway_noise == 'y':
+        print(">> DIAGNOSIS: Transition-Induced Sensory Overload (ADHD/OCD Agitator).")
+        print("   PROTOCOL: Implement staggered 4-minute bell schedules. Designate 3 'Low-Stim' quiet corridors.")
+        print("   JUSTIFICATION: High-decibel chaos prevents cortisol reset between rigorous academic blocks.\n")
+        
+    # Executive Function / Burnout Logic
+    if ap_dropout > 15.0:
+        print(f">> DIAGNOSIS: Acute Academic Burnout. AP Dropout rate at {ap_dropout}% is critical.")
+        print("   PROTOCOL: Deploy asynchronous 'Catch-Up' blocks bi-weekly. Implement Executive Functioning workshops.")
+        print("   JUSTIFICATION: High-achieving students are masking severe anxiety. The schedule must build in cognitive relief.\n")
+    else:
+        print(">> DIAGNOSIS: AP/Honors retention is stable. Monitor for hidden masking behaviors.\n")
+
+    print("=========================================================")
+    print(" STATUS: AUDIT COMPLETE.")
+    print(" NEXT STEP: Submit generated PDF for Clinical Director Sign-Off.")
+    print("=========================================================")
+
+# Execute the engine
+generate_action_plan()
